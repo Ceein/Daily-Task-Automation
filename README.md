@@ -32,5 +32,5 @@ The automated script (`test_my_website.py`) performs a full user workflow:
   ```bash
   python test_my_website.py
   ```
-```
+
 
